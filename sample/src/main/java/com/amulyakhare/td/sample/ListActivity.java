@@ -10,7 +10,6 @@ import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.ListView;
 import android.widget.TextView;
-
 import com.amulyakhare.td.R;
 import com.amulyakhare.td.sample.sample.DrawableProvider;
 import com.amulyakhare.textdrawable.TextDrawable;

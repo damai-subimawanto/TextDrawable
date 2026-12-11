@@ -5,6 +5,7 @@ import android.graphics.drawable.AnimationDrawable;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.res.ResourcesCompat;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.*;
@@ -80,7 +81,11 @@ public class MainActivity extends AppCompatActivity implements AdapterView.OnIte
             if (item.getNavigationInfo() != DataSource.NO_NAVIGATION) {
                 holder.textView.setCompoundDrawablesWithIntrinsicBounds(null,
                         null,
-                        getResources().getDrawable(R.drawable.ic_action_next_item),
+                        ResourcesCompat.getDrawable(
+                                getResources(),
+                                R.drawable.ic_action_next_item,
+                                null
+                        ),
                         null);
             }
             else {
@@ -107,13 +112,13 @@ public class MainActivity extends AppCompatActivity implements AdapterView.OnIte
 
     private static class ViewHolder {
 
-        private ImageView imageView;
+        private final ImageView imageView;
 
-        private TextView textView;
+        private final TextView textView;
 
         private ViewHolder(View view) {
-            imageView = (ImageView) view.findViewById(R.id.imageView);
-            textView = (TextView) view.findViewById(R.id.textView);
+            imageView = view.findViewById(R.id.imageView);
+            textView = view.findViewById(R.id.textView);
         }
     }
 }
