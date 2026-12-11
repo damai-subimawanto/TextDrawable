@@ -7,19 +7,19 @@ This light-weight library provides images with letter/text like the Gmail app. I
 
 ###How to use
 
-#### Import with Gradle:
+#### Import with Gradle (JitPack):
 
 ```groovy
-repositories{
-    maven {
-        url 'http://dl.bintray.com/amulyakhare/maven'
-    }
+repositories {
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-    compile 'com.amulyakhare:com.amulyakhare.textdrawable:1.0.1'
+    implementation 'com.github.damai-subimawanto:textdrawable:<release-tag>'
 }
 ```
+
+Replace `<release-tag>` with a release tag from this repository.
 
 ####1. Create simple tile:
 
